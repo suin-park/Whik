@@ -37,7 +37,7 @@ WHIK Studio는 Windows와 리눅스에서 쓰는 무료 올인원 영상 제작 
 
 ## 매뉴얼
 
-처음 시작하기, 화면 구성, 단축키, 작업별 안내, 모든 노드의 옵션 설명을 [**whik.co.kr/manual**](https://whik.co.kr/manual)에서 볼 수 있습니다. 한국어, English, 日本語, 中文을 지원합니다.
+처음 시작하기, 화면 구성, 단축키, 작업별 안내, 모든 노드의 옵션 설명을 [**whiklab.com/manual**](https://whiklab.com/manual)에서 볼 수 있습니다. 한국어, English, 日本語, 中文을 지원합니다.
 
 ## 주요 기능
 
@@ -146,7 +146,7 @@ Claude, OpenAI, Gemini 중에서 고를 수 있고, 각 서비스의 API 키는 
 
 - 개인 용도와 상업 용도 모두 무료로 사용할 수 있습니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 참고하세요.
 - 포함된 서드파티 구성 요소와 라이선스는 설치 폴더의 `THIRD_PARTY_NOTICES.txt`와 `licenses` 폴더에 있습니다.
-- 문의: support@whiklab.com, https://whik.co.kr
+- 문의: support@whiklab.com, https://whiklab.com
 
 ---
 
@@ -171,7 +171,7 @@ New versions come straight from **Help > Check for Updates** in the app.
 
 ### Manual
 
-Getting started, the screen, shortcuts, guides by task and every node's options at [**whik.co.kr/manual**](https://whik.co.kr/manual), in Korean, English, Japanese and Chinese.
+Getting started, the screen, shortcuts, guides by task and every node's options at [**whiklab.com/manual**](https://whiklab.com/manual), in Korean, English, Japanese and Chinese.
 
 ### Features
 
@@ -280,6 +280,6 @@ Pick Claude, OpenAI or Gemini and use your own API key for it. Usage is billed t
 
 - Free for personal and commercial use; see [LICENSE.txt](LICENSE.txt).
 - Third-party components and their licences are listed in `THIRD_PARTY_NOTICES.txt` and the `licenses` folder of the installation.
-- Contact: support@whiklab.com, https://whik.co.kr
+- Contact: support@whiklab.com, https://whiklab.com
 
 © 2026 Whik Lab
