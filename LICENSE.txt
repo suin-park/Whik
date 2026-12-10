@@ -4,7 +4,9 @@ Copyright (c) 2026 Whik Lab. All rights reserved.
 
 1. Free use
    You may install and use WHIK Studio free of charge, for personal and commercial work,
-   on any number of computers. What you make with it is yours.
+   on any number of computers. Versions released from 5 December 2026 need a free WHIK
+   account sign-in; PCs signed in at once: 1 on a free account, up to 3 with a WHIK
+   membership. No membership is needed to use it. What you make with it is yours.
 
 2. Copies
    You may pass on copies of the unmodified installer, free of charge. You may not sell
@@ -28,4 +30,4 @@ Copyright (c) 2026 Whik Lab. All rights reserved.
    their respective owners.
 
 Contact
-   Whik Lab - https://whiklab.com - support@whiklab.com
+   Whik Lab - https://whik.co.kr - support@whiklab.com

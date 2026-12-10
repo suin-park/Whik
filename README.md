@@ -6,6 +6,14 @@
 
 **영상 편집부터 합성, 3D, AI까지 한 프로그램에서. 무료 영상 제작 툴**
 
+<p align="center">
+  <a href="https://whiklab.com/products/studio?utm_source=github&utm_medium=readme"><b>whiklab.com에서 무료로 내려받기</b></a>
+  &nbsp;|&nbsp;
+  <a href="https://whiklab.com/manual?utm_source=github&utm_medium=readme">4개 언어 매뉴얼</a>
+  &nbsp;|&nbsp;
+  <a href="https://whiklab.com/manual/nodes?utm_source=github&utm_medium=readme">노드 레퍼런스</a>
+</p>
+
 WHIK Studio는 Windows와 리눅스에서 쓰는 무료 올인원 영상 제작 프로그램입니다. 타임라인에서 컷을 편집하고 자막과 소리를 다듬다가, 손이 많이 가는 장면은 같은 프로그램의 노드 합성으로 보내 키잉, 로토, 트래킹으로 완성합니다. 3D 가우시안 스플랫(3DGS)과 사실적인 3D 렌더, 내 PC에서 돌아가는 AI 기능, Maya, Blender, Unreal 장면의 실시간 연결까지 한곳에서 다룹니다.
 
 ![타임라인 편집](screenshot-edit.jpg)
@@ -28,12 +36,12 @@ WHIK Studio는 Windows와 리눅스에서 쓰는 무료 올인원 영상 제작 
 
 ## 다운로드
 
-[**최신 버전 다운로드 (Releases)**](https://github.com/suin-park/Whik/releases/latest)
+[**whiklab.com에서 최신 버전 무료로 내려받기**](https://whiklab.com/products/studio?utm_source=github&utm_medium=readme)
 
-- Windows: `WHIK-Studio-<버전>-Setup.exe`
-- 리눅스: `WHIK-Studio-<버전>-x86_64.AppImage`
-
-새 버전이 나오면 앱의 **도움말 > 업데이트 확인**에서 바로 받을 수 있습니다.
+- Windows 10, 11 (64비트)와 64비트 리눅스를 지원합니다.
+- 모든 기능과 앞으로의 업데이트가 무료이며, 처음 실행할 때 무료 WHIK 계정으로 로그인합니다.
+- 새 버전이 나오면 앱의 **도움말 > 업데이트 확인**에서 바로 받을 수 있습니다.
+- 새 버전은 whiklab.com으로만 배포합니다. 이 저장소의 Releases는 예전 버전입니다.
 
 ## 매뉴얼
 
@@ -91,14 +99,14 @@ WHIK Studio는 Windows와 리눅스에서 쓰는 무료 올인원 영상 제작 
 ## 설치
 
 **Windows**
-1. `WHIK-Studio-<버전>-Setup.exe`를 내려받아 실행합니다.
+1. [whiklab.com](https://whiklab.com/products/studio?utm_source=github&utm_medium=readme)에서 설치 프로그램을 내려받아 실행합니다.
 2. **"Windows의 PC 보호"** 창이 뜨면 **추가 정보 → 실행**을 누릅니다. 아직 코드 서명을 하지 않은 프로그램이라 나오는 안내입니다.
 3. 설치가 끝나면 시작 메뉴나 바탕화면의 **WHIK Studio**로 실행합니다.
 
 삭제는 Windows **설정 → 앱 → 설치된 앱**에서 WHIK Studio를 제거하면 됩니다.
 
 **리눅스**
-1. `WHIK-Studio-<버전>-x86_64.AppImage`를 내려받습니다.
+1. [whiklab.com](https://whiklab.com/products/studio?utm_source=github&utm_medium=readme)에서 `WHIK-Studio-<버전>-x86_64.AppImage`를 내려받습니다.
 2. 실행 권한을 주고 엽니다. 설치는 필요 없습니다.
    ```
    chmod +x WHIK-Studio-<버전>-x86_64.AppImage
@@ -144,9 +152,9 @@ Claude, OpenAI, Gemini 중에서 고를 수 있고, 각 서비스의 API 키는 
 
 ## 라이선스와 문의
 
-- 개인 용도와 상업 용도 모두 무료로 사용할 수 있습니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 참고하세요.
+- 개인 용도와 상업 용도 모두 무료로 사용할 수 있습니다. 설치하는 PC 수에는 제한이 없고, 동시에 로그인하는 PC는 무료 계정 1대입니다. 자세한 내용은 [LICENSE.txt](LICENSE.txt)를 참고하세요.
 - 포함된 서드파티 구성 요소와 라이선스는 설치 폴더의 `THIRD_PARTY_NOTICES.txt`와 `licenses` 폴더에 있습니다.
-- 문의: support@whiklab.com, https://whiklab.com
+- 문의: support@whiklab.com, [whiklab.com](https://whiklab.com/products/studio?utm_source=github&utm_medium=readme)
 
 ---
 
@@ -156,18 +164,26 @@ Claude, OpenAI, Gemini 중에서 고를 수 있고, 각 서비스의 API 키는 
 
 **Edit, composite, 3D and AI in one free program**
 
+<p align="center">
+  <a href="https://whiklab.com/en/products/studio?utm_source=github&utm_medium=readme"><b>Download free at whiklab.com</b></a>
+  &nbsp;|&nbsp;
+  <a href="https://whiklab.com/en/manual?utm_source=github&utm_medium=readme">Manual in four languages</a>
+  &nbsp;|&nbsp;
+  <a href="https://whiklab.com/en/manual/nodes?utm_source=github&utm_medium=readme">Node reference</a>
+</p>
+
 WHIK Studio is a free all-in-one video production program for Windows and Linux. Cut your edit on the timeline, polish captions and sound, and send the shots that need more work to the same program's node compositing for keying, roto and tracking. 3D Gaussian splats (3DGS), realistic 3D rendering, AI that runs on your own PC, and your Maya, Blender and Unreal scenes coming in live, all in one place.
 
 Screenshots (above): timeline editing, 3DGS scene editing with 2D compositing, tracking and roto, image projection and 3D rendering, AI day to night, ray traced rendering.
 
 ### Download
 
-[**Download the latest version (Releases)**](https://github.com/suin-park/Whik/releases/latest)
+[**Download the latest version free at whiklab.com**](https://whiklab.com/en/products/studio?utm_source=github&utm_medium=readme)
 
-- Windows: `WHIK-Studio-<version>-Setup.exe`
-- Linux: `WHIK-Studio-<version>-x86_64.AppImage`
-
-New versions come straight from **Help > Check for Updates** in the app.
+- Windows 10 / 11 (64-bit) and 64-bit Linux.
+- Every feature and every update to come is free; on first start you sign in with a free WHIK account.
+- New versions come straight from **Help > Check for Updates** in the app.
+- New versions are published at whiklab.com only; the Releases here are older versions.
 
 ### Manual
 
@@ -225,14 +241,14 @@ Getting started, the screen, shortcuts, guides by task and every node's options 
 ### Install
 
 **Windows**
-1. Download and run `WHIK-Studio-<version>-Setup.exe`.
+1. Download the installer from [whiklab.com](https://whiklab.com/en/products/studio?utm_source=github&utm_medium=readme) and run it.
 2. If **"Windows protected your PC"** appears, click **More info → Run anyway** (the program is not code-signed yet).
 3. Open **WHIK Studio** from the Start menu or the desktop.
 
 To uninstall, remove WHIK Studio in Windows **Settings → Apps → Installed apps**.
 
 **Linux**
-1. Download `WHIK-Studio-<version>-x86_64.AppImage`.
+1. Download `WHIK-Studio-<version>-x86_64.AppImage` from [whiklab.com](https://whiklab.com/en/products/studio?utm_source=github&utm_medium=readme).
 2. Make it executable and open it; nothing to install.
    ```
    chmod +x WHIK-Studio-<version>-x86_64.AppImage
@@ -278,8 +294,8 @@ Pick Claude, OpenAI or Gemini and use your own API key for it. Usage is billed t
 
 ### Licence and contact
 
-- Free for personal and commercial use; see [LICENSE.txt](LICENSE.txt).
+- Free for personal and commercial use, on any number of computers; a free account is signed in on 1 PC at a time. See [LICENSE.txt](LICENSE.txt).
 - Third-party components and their licences are listed in `THIRD_PARTY_NOTICES.txt` and the `licenses` folder of the installation.
-- Contact: support@whiklab.com, https://whiklab.com
+- Contact: support@whiklab.com, [whiklab.com](https://whiklab.com/en/products/studio?utm_source=github&utm_medium=readme)
 
 © 2026 Whik Lab
